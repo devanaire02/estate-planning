@@ -1,0 +1,59 @@
+/* Off-white page in an onyx frame, the same as the three tools it opens. Gold = the family's. Black = state tax. Grey = what the estate tax still counts. */
+:root{--ink:#151515;--soft:#1b1a18;--mute:#47433c;--gold:#80591a;--line:#b98f42;--lit:#dcbc7c;--hair:rgba(110,80,20,.42);--faint:rgba(60,48,20,.2);--serif:'Newsreader',Georgia,serif;--sans:'Archivo',system-ui,sans-serif;--ease:cubic-bezier(.4,0,.2,1);--side:4.4rem}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:clamp(12px,min(1vw,1.36vh),24px);background:#f6f1e6}
+body{min-height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);font:400 1rem/1.45 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}h1,h2{font-family:var(--serif);font-weight:300;letter-spacing:-.018em;font-optical-sizing:auto}
+.ground{position:fixed;inset:0;z-index:-1;background:linear-gradient(165deg,#fffefb,#f6f1e6)}.ground canvas{position:absolute;inset:0;width:100%;height:100%}
+
+.top{height:4.4rem;padding:0 var(--side);display:flex;align-items:center;gap:.9rem;background:linear-gradient(90deg,#171717,#2e2d2b 60%,#1b1b1a);color:var(--lit)}
+#seal{width:2.5rem;height:2.5rem;overflow:visible}#seal path{fill:none;stroke:var(--lit);stroke-width:.9;vector-effect:non-scaling-stroke}
+.brand{font-size:.95rem;font-stretch:118%;letter-spacing:.02em;white-space:nowrap}.brand b{font-weight:600;color:#fffdf8}.here{color:#dcd6c8;border-left:1px solid #6b5c3b;margin-left:.5rem;padding-left:1.4rem}
+
+main{display:grid;grid-template-rows:auto minmax(17rem,1fr) minmax(21.5rem,1.12fr);min-height:0}
+h1{font-size:min(5.7vw,10.4vh);line-height:1;padding:clamp(1.2rem,3.4vh,2.6rem) var(--side) 0;white-space:nowrap}h1 i{color:var(--gold)}
+h2{line-height:1.06;text-wrap:balance}.say p{color:var(--soft);line-height:1.42;text-wrap:pretty}
+.go{display:inline-block;justify-self:start;padding:.55em 1.1em;border:1px solid var(--hair);background:rgba(255,255,255,.5);font-weight:500;transition:background .35s,color .35s,border-color .35s}.door:is(:hover,:focus-visible) .go{background:#1b1a19;border-color:#1b1a19;color:#fffdf8}
+.door{position:relative;min-width:0;min-height:0}.door:focus-visible{outline:2px solid var(--line);outline-offset:-6px}
+
+/* the main question: goals on the left, what they build on the right */
+.first{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:4.4rem;align-items:center;padding:1.6rem var(--side) 2rem}
+.first h2{font-size:3.15rem}.first p{font-size:1.24rem;margin-top:1.1rem;max-width:36em}.first .go{font-size:1.1rem;margin-top:1.5rem}
+.plan{height:100%;max-height:27rem;display:grid;grid-template-columns:15rem 17.2rem;justify-content:space-between}
+.goals,.pieces{display:grid;align-items:center}.goals{padding:1.4rem 0}.goals b,.pieces b{display:flex;align-items:center;white-space:nowrap}
+.goals b{height:3.5rem;padding:0 1.2rem;background:linear-gradient(160deg,#2b2a28,#171717);color:#fffdf8;font-weight:500;font-size:1.08rem}
+.pieces b{height:3.1rem;padding:0 1.2rem;background:#fff;border:1px solid var(--faint);border-left:2px solid var(--line);font:400 1.3rem/1 var(--serif);transition:background .5s var(--ease)}
+
+/* three more */
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr) auto auto auto;min-height:0;margin:0 var(--side);border-top:1px solid var(--hair)}
+.three .door{display:grid;grid-row:span 4;grid-template-rows:subgrid;padding:0 2.2rem 1.5rem}.three .say{display:contents}.three .door:first-child{padding-left:0}.three .door:last-child{padding-right:0}.three .door+.door{border-left:1px solid var(--faint)}
+.three h2{font-size:2.08rem;position:relative;padding-top:.5rem}.three p{font-size:1.08rem;margin-top:.55rem;max-width:32em}.three .go{margin-top:1rem}
+.three .pic{position:relative;min-height:0}
+.door::before{content:"";position:absolute;z-index:2;left:0;right:0;top:-2px;height:3px;background:var(--line);transform:scaleX(0);transform-origin:0 0;transition:transform .6s var(--ease)}.three .door:is(:hover,:focus-visible)::before{transform:none}.first::before{display:none}
+
+#map{position:absolute;inset:1.5rem 0 1.2rem;width:100%;height:calc(100% - 2.7rem);overflow:visible}
+#map rect{fill:rgba(255,255,255,.7);stroke:rgba(110,80,20,.3);stroke-width:1}#map .cloth path{stroke:#55514a;stroke-width:.9}#map .from{stroke:#80591a;stroke-width:2;fill:#fff}#map .from+.cloth path{stroke:#151515;stroke-width:1.25}#map .to{stroke:#151515;stroke-width:2;fill:#fff}
+#map .silk path{fill:none;stroke:#a87d32;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:0}.door:is(:hover,:focus-visible) #map .silk path{animation:draw 1.5s calc(var(--i)*28ms) var(--ease) backwards}@keyframes draw{from{stroke-dashoffset:1}}
+#slabs{position:absolute;left:-2.2rem;top:0;width:calc(100% + 4.4rem);height:100%}
+
+/* the filing cabinet, the same one the Toolbox opens with */
+#cabinet{position:absolute;inset:0;container-type:size}.stand{position:absolute;inset:0;font-size:min(2.16cqh,1.9cqw);perspective:95em;perspective-origin:60% 34%}
+.c3,.dw{position:absolute;transform-style:preserve-3d}.c3 i{position:absolute;display:block}
+.c3{--w:20em;--h:27em;--d:20em;--hd:8.2em;width:var(--w);height:var(--h);left:calc(50% - 10em);bottom:10em;transform:rotateX(-24deg) rotateY(-31deg)}
+.back,.rt,.lid,.base{top:0;left:0}.back{width:var(--w);height:var(--h);background:#0b0b0b;transform:translateZ(calc(var(--d)*-1))}
+.rt{width:var(--d);height:var(--h);transform-origin:0 0;background:linear-gradient(90deg,#34322f,#1f1e1c 55%,#161514);outline:1px solid #262522}.c3 .rt{left:var(--w);transform:rotateY(90deg)}.c3 .lt{left:0;transform:rotateY(90deg)}
+.lid{width:var(--w);height:var(--d);transform-origin:0 0;transform:translateZ(calc(var(--d)*-1)) rotateX(90deg);background:linear-gradient(200deg,#57534b,#3a3833 45%,#2a2926)}
+.base{width:var(--w);height:var(--d);transform-origin:0 0;transform:translateY(var(--h)) translateZ(calc(var(--d)*-1)) rotateX(90deg);background:#070707}
+.rail{left:0;width:var(--w);height:.62em;background:linear-gradient(#3a3834,#1a1918)}
+.floor{width:calc(var(--w)*2.3);height:calc(var(--d)*2.3);left:-14em;top:var(--h);transform-origin:0 0;transform:translateZ(calc(var(--d)*-1.2)) rotateX(90deg);background:radial-gradient(closest-side,rgba(60,42,12,.5),rgba(60,42,12,.2) 50%,transparent)}
+.dw{left:.45em;width:19.1em;height:var(--hd);top:calc(.6em + var(--k)*8.8em);transform:translateZ(calc(var(--rest)*17em));transition:transform 1.25s var(--ease)}.door:is(:hover,:focus-visible) .dw{transform:translateZ(calc(var(--open)*17em))}
+.sd{width:19em;height:5.4em;top:2.6em;left:0;transform-origin:0 0;transform:rotateY(90deg);background:linear-gradient(90deg,#45413a,#1c1b19)}.sd+.sd{left:19.1em;background:linear-gradient(90deg,#2d2b28,#121211)}
+.bed{width:19.1em;height:19em;top:7.9em;left:0;transform-origin:0 0;transform:translateZ(-19em) rotateX(90deg);background:#0d0d0c}
+.file{left:.75em;width:17.6em;height:7.75em;top:.1em;transform:translateZ(calc(-1.5em - var(--i)*2.15em))}.file::before,.file::after{content:"";position:absolute}.file::before{inset:1.3em 0 0;background:linear-gradient(178deg,#fffdf7,#f1e6cb 70%,#d9c79d);border:.06em solid #b1945a}.file::after{top:0;left:calc(var(--t)*4.4em + .1em);width:4.3em;height:1.36em;background:linear-gradient(#fff,#f3e6c6);border:.07em solid #a8894c;border-bottom:0}
+.inner{width:19.1em;height:var(--hd);background:#1b1a18}.edge{width:19.1em;height:.8em;transform-origin:0 0;transform:rotateX(90deg);background:linear-gradient(#6a655a,#8d7a4d)}
+.face{width:19.1em;height:var(--hd);transform:translateZ(.8em);background:linear-gradient(172deg,#45423c 0,#2a2825 14%,#1b1a19 60%,#101010);box-shadow:inset 0 0 0 .08em #0b0b0b,inset 0 0 0 .16em rgba(220,188,124,.28)}
+.face::before,.face::after{content:"";position:absolute;left:50%;translate:-50% 0}.face::before{top:1.5em;width:10em;height:2.3em;background:linear-gradient(170deg,#fff,#f4ead2);box-shadow:0 0 0 .22em #b28a40,0 0 0 .3em #f0d9a2}.face::after{top:5.15em;width:5.6em;height:.72em;border-radius:.1em;background:linear-gradient(#f3dfb0,#cda75c 45%,#8b6a2c);box-shadow:0 .55em .5em rgba(0,0,0,.7)}
+
+footer{padding:.5rem var(--side) 1.1rem;font-size:.9rem;color:var(--mute)}
+@media (max-height:700px){html{font-size:11.2px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
