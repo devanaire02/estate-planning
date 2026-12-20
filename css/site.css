@@ -10,8 +10,9 @@ a{color:inherit;text-decoration:none}h1,h2{font-family:var(--serif);font-weight:
 #seal{width:2.5rem;height:2.5rem;overflow:visible}#seal path{fill:none;stroke:var(--lit);stroke-width:.9;vector-effect:non-scaling-stroke}
 .brand{font-size:.95rem;font-stretch:118%;letter-spacing:.02em;white-space:nowrap}.brand b{font-weight:600;color:#fffdf8}.here{color:#dcd6c8;border-left:1px solid #6b5c3b;margin-left:.5rem;padding-left:1.4rem}
 
-main{display:grid;grid-template-rows:auto minmax(17rem,1fr) minmax(21.5rem,1.12fr);min-height:0}
-h1{font-size:min(5.7vw,10.4vh);line-height:1;padding:clamp(1.2rem,3.4vh,2.6rem) var(--side) 0;white-space:nowrap}h1 i{color:var(--gold)}
+main{display:grid;grid-template-rows:auto auto minmax(17rem,1fr) minmax(21.5rem,1.12fr);min-height:0}
+.kicker{display:flex;align-items:center;gap:1rem;padding:clamp(1.2rem,3.4vh,2.6rem) var(--side) 0;font:500 clamp(1rem,1.2vw,1.35rem)/1.2 var(--sans);font-stretch:118%;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.kicker::before{content:"";flex:none;width:3rem;height:1.5px;background:currentColor}
+h1{font-size:min(4.4vw,8vh);line-height:1;padding:clamp(.5rem,1.2vh,.9rem) var(--side) 0;white-space:nowrap}h1 b{font-weight:500}
 h2{line-height:1.06;text-wrap:balance}.say p{color:var(--soft);line-height:1.42;text-wrap:pretty}
 .go{display:inline-block;justify-self:start;padding:.55em 1.1em;border:1px solid var(--hair);background:rgba(255,255,255,.5);font-weight:500;transition:background .35s,color .35s,border-color .35s}.door:is(:hover,:focus-visible) .go{background:#1b1a19;border-color:#1b1a19;color:#fffdf8}
 .door{position:relative;min-width:0;min-height:0}.door:focus-visible{outline:2px solid var(--line);outline-offset:-6px}
