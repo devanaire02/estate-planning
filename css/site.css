@@ -58,3 +58,5 @@ h2{line-height:1.06;text-wrap:balance}.say p{color:var(--soft);line-height:1.42;
 footer{padding:.5rem var(--side) 1.1rem;font-size:.9rem;color:var(--mute)}
 @media (max-height:700px){html{font-size:11.2px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+a.home{display:flex;align-items:center;gap:.9rem;color:inherit;text-decoration:none;cursor:pointer}a.home:focus-visible{outline:1px solid #dcbc7c;outline-offset:5px}
